@@ -36,3 +36,4 @@ public class Driver {
         System.out.println("Albums Published: "+ singer1.getAlbums());
     }
 }
+
