@@ -60,7 +60,7 @@
         <VBox spacing="10" prefHeight="200">
             <children>
                 <Button text="Display" fx:id="displayButton"/>
-                <TextArea fx:id="outputArea" prefHeight="210"/>
+                <TextArea fx:id="outputArea" prefHeight="200"/>
             </children>
         </VBox>
     </bottom>
