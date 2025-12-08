@@ -27,9 +27,9 @@ public class HelloController {
     private void initialize() {
         try {
             connection = DriverManager.getConnection(
-                "jdbc:postgresql://aws-1-us-east-2.pooler.supabase.com:5432/postgres?sslmode=require",
-                        "postgres.mcgddpbprzhaexjqmscu",
-                    "SuperGrumpyBear27"
+                "<URL>",
+                        "<USER>",
+                    "<PASSWORD>"
             );
 
             connection.setAutoCommit(true);
